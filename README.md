@@ -5,7 +5,7 @@ Análise exploratória em Python da base **Brasil.IO – COVID-19** (25/02/2020 
 ## Integrantes
 - Natacha Stephany Sousa da Silva
 - João Matheus Araújo Braga Martins
-- Samuel
+- Sergio Murilo Santos Da Silva
 
 ## Base de dados
 - **Fonte:** [Brasil.IO](https://brasil.io/dataset/covid19/), espelhada no Kaggle em [`rafaelds/covid19-brasilio`](https://www.kaggle.com/datasets/rafaelds/covid19-brasilio)
